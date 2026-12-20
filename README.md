@@ -1,2 +1,2 @@
 # nuskill
-nuskill 主技能，持續geng
+nuskill 主技能，持续更新中...
